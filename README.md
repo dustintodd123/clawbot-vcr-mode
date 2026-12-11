@@ -6,8 +6,12 @@ VCR Mode is replacement firmware for the [HackMakeMod ClawBot robotic arm kit](h
 
 ![Boot animation and Ready screen](docs/images/boot-and-ready.png)
 
-> **Open in Axie Studio:** _Studio link coming soon._
->
+[![Open in Axie Studio](https://img.shields.io/badge/Open_in-Axie_Studio-2ea44f?style=for-the-badge)](https://studio.axiometa.io/dashboard?tab=community&project=31ac54c3-1c92-4bab-a469-2f0075c8f1a7)
+
+**The fastest way to install VCR Mode is the [Axie Studio community edition](https://studio.axiometa.io/dashboard?tab=community&project=31ac54c3-1c92-4bab-a469-2f0075c8f1a7).** It's the same firmware as this repo, published as a ready-to-flash project in Axie Studio, the tool HackMakeMod uses for the stock ClawBot firmware. Open it, make your own copy, and flash it to your ClawBot. You don't need to install anything or copy any code.
+
+Use this GitHub repo if you want to read the code, use the Arduino IDE instead of Studio, or report a problem.
+
 > This is a community mod. It isn't made or supported by HackMakeMod or Axiometa.
 
 ## Features
@@ -61,11 +65,15 @@ VCR Mode uses the same hardware and ports as the stock ClawBot firmware, so you 
 
 ### Option 1: Axie Studio (easiest)
 
-1. Open the VCR Mode project in Axie Studio using the link at the top of this page.
+1. Open the [ClawBot VCR Mode community edition](https://studio.axiometa.io/dashboard?tab=community&project=31ac54c3-1c92-4bab-a469-2f0075c8f1a7) in Axie Studio. Sign in if Studio asks you to.
 2. Make your own copy of the project.
 3. Connect your Genesis Mini with a USB-C cable and flash the project.
 
+This is the same way you installed the stock firmware when you built your ClawBot. To go back to the stock firmware, flash the [original ClawBot project](https://studio.axiometa.io/community/ae26a31c-1778-4246-9b72-738fa8aa1a36) again.
+
 ### Option 2: Copy the code into Studio yourself
+
+Use this option if you want a newer version from this repo than the one in the community edition.
 
 1. Open the [stock ClawBot project](https://studio.axiometa.io/community/ae26a31c-1778-4246-9b72-738fa8aa1a36) in Axie Studio and make your own copy.
 2. Replace its code with the contents of [`clawbot_vcr_mode/clawbot_vcr_mode.ino`](clawbot_vcr_mode/clawbot_vcr_mode.ino).
